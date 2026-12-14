@@ -1,29 +1,27 @@
-# todo-vue
+# Lista de tarefas em Vue.js
 
-This template should help get you started developing with Vue 3 in Vite.
+Projeto de estudo para praticar Vue.js. É uma lista de tarefas simples: você adiciona tarefas, marca as que já fez e filtra entre todas, pendentes e concluídas.
 
-## Recommended IDE Setup
+## O que eu pratiquei
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Componentes em Vue 3 (`Cabecalho`, `Formulario` e `ListaDeTarefas`)
+- Estado com `reactive` e envio de dados entre componentes por props
+- Listas com `v-for` e mensagens condicionais com `v-if`
+- Layout com Bootstrap
 
-## Customize configuration
+## Tecnologias
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Vue 3, Vite e Bootstrap.
 
-## Project Setup
+## Como rodar
 
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+Depois, abra no navegador o endereço que aparecer no terminal.
 
-```sh
-npm run build
-```
+---
+
+Projeto feito para fins de estudo.
